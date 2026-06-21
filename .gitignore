@@ -1,0 +1,37 @@
+# Backend
+backend/.env
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.db
+backend/.pytest_cache/
+backend/.coverage
+backend/htmlcov/
+*.pyc
+.pytest_cache/
+
+# Frontend
+node_modules/
+dist/
+.vite/
+build/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Cache
+__pycache__/
+*.pyo
+*.pyd
+.Python
